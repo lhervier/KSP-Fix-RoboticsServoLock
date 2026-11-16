@@ -1,0 +1,4 @@
+obj/
+GameData/KSPFixRoboticsServoLock/*.dll
+GameData/*.zip
+__pycache__/
