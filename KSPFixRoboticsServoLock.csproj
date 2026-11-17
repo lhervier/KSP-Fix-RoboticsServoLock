@@ -3,7 +3,7 @@
     <TargetFramework>net472</TargetFramework>
     <AssemblyName>KSPFixRoboticsServoLock</AssemblyName>
     <RootNamespace>com.github.lhervier.ksp.fix.roboticsservolock</RootNamespace>
-    <Version>0.1.0</Version>
+    <Version>0.1.0-dev</Version>
     <Description>Lets a still hinge near +-90 degrees be locked: reads its angle from its rotation, not from Euler angles</Description>
     <!-- Straight into the folder that gets copied to the GameData of KSP. -->
     <OutputPath>GameData\KSPFixRoboticsServoLock</OutputPath>
