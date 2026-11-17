@@ -1,4 +1,5 @@
 using System;
+using System.Reflection;
 using HarmonyLib;
 using UnityEngine;
 
@@ -16,7 +17,9 @@ namespace com.github.lhervier.ksp.fix.roboticsservolock
         private void Start()
         {
             Settings.Load();
-            Log.Info($"Version {typeof(KSPFixRoboticsServoLock).Assembly.GetName().Version}, " +
+            string version = typeof(KSPFixRoboticsServoLock).Assembly
+                .GetCustomAttribute<AssemblyInformationalVersionAttribute>()?.InformationalVersion;
+            Log.Info($"Version {version}, " +
                 $"exactAngle {Settings.ExactAngle}, log level {Log.Level}");
             if (!Settings.ExactAngle)
             {
